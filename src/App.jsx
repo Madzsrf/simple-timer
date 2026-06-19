@@ -57,7 +57,6 @@ function App() {
       {/* Main Container */}
       <div className="max-w-md w-full space-y-6">
         
-        {/* Simple Header with Theme Switcher */}
         <header className={`flex justify-between items-center border-b pb-4 ${
           isDarkMode ? 'border-zinc-800' : 'border-stone-300'
         }`}>
@@ -68,7 +67,6 @@ function App() {
             </p>
           </div>
           
-          {/* Simple Toggle Button */}
           <button
             onClick={() => setIsDarkMode(!isDarkMode)}
             className={`text-xs font-semibold px-3 py-1.5 rounded border transition-colors ${
@@ -81,7 +79,6 @@ function App() {
           </button>
         </header>
 
-        {/* Stopwatch Circle Chassis */}
         <div className={`rounded-full aspect-square w-full max-w-[280px] mx-auto flex flex-col items-center justify-center border-4 shadow-sm transition-colors ${
           isDarkMode ? 'border-zinc-800 bg-zinc-900' : 'border-stone-300 bg-white'
         }`}>
@@ -102,7 +99,6 @@ function App() {
           </span>
         </div>
 
-        {/* Horizontal Control Bar */}
         <div className="flex gap-3 max-w-[280px] mx-auto w-full">
           <button
             onClick={resetTimer}
@@ -127,7 +123,6 @@ function App() {
           </button>
         </div>
 
-        {/* Log Book Box */}
         <div className={`rounded border p-4 transition-colors ${
           isDarkMode ? 'border-zinc-800 bg-zinc-900' : 'border-stone-300 bg-white'
         }`}>
